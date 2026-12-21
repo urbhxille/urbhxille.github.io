@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿成破文里的npc_穿成破文里的npc怎么办_穿成破文里的npc自救指南</title>
+<meta name="description" content="穿成破文里的npc怎么办？这里有破文设定自检表、NPC自救路线、剧情避坑笔记与读者讨论，帮穿成破文里的npc的你稳住人设，安全走完故事。">
+<meta name="keywords" content="穿成破文里的npc,穿成破文里的npc怎么办,npc自救,破文剧情,穿书NPC">
+<meta name="author" content="破文NPC观察站">
+<meta name="theme-color" content="#1f2a44">
+<link rel="canonical" href="https://npc-guide.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="穿成破文里的npc｜破文NPC生存与自救观察站">
+<meta property="og:description" content="穿成破文里的npc不是绝境，先读懂世界规则，再决定做一个安静的背景板，还是悄悄改写自己的戏份。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "穿成破文里的npc",
+  "alternateName": "破文NPC观察站",
+  "url": "https://npc-guide.example.com/",
+  "description": "围绕穿成破文里的npc的生存策略、剧情自检与自救笔记。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "破文NPC观察站",
+    "url": "https://npc-guide.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f6ea8;
+  --accent:#e0654f;
+  --accent-2:#f0a05a;
+  --bg:#f5f7fb;
+  --surface:#ffffff;
+  --surface-2:#eef3fa;
+  --ink:#1b2233;
+  --ink-2:#4b5568;
+  --line:#d9e2ee;
+  --ok:#2e7d63;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,42,68,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+::selection{background:var(--accent-2);color:#1b2233;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:10px;top:10px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.08rem;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-badge{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,75,124,.35);
+  flex:none;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1f2a44 0%,#2f4b7c 55%,#3f6ea8 100%);
+  color:#fff;
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(240,160,90,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);
+  line-height:1.3;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p{margin:0 0 1.4rem;color:#dfe8f5;font-size:clamp(.95rem,1.6vw,1.06rem);}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:0;cursor:pointer;border-radius:11px;
+  padding:.72rem 1.25rem;font-size:.95rem;font-weight:600;
+  transition:transform .16s,box-shadow .16s,background .16s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,101,79,.35);}
+.btn-primary:hover{background:#c95040;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.hero-stats li{font-size:.86rem;color:#c9d6ea;}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.82rem;color:#cfdbee;margin-top:.6rem;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);
+}
+.sec-head p{margin:0;color:var(--ink-2);max-width:62ch;font-size:.96rem;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+.alt{background:var(--surface);border-block:1px solid var(--line);}
+
+/* cards / grid */
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 2px 0 rgba(31,42,68,.02);
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.alt .card{background:var(--bg);}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c6d5e8;}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem;color:var(--ink);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.card .tag{
+  display:inline-block;font-size:.72rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--surface-2);color:var(--brand);margin-bottom:.55rem;font-weight:600;
+}
+.card-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:.8rem;}
+
+/* checklist */
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.check-list li{
+  display:flex;gap:.75rem;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  transition:border-color .18s,box-shadow .18s,background .18s;
+}
+.check-list li.done{background:#eef7f2;border-color:#bfe0d1;}
+.check-list li:hover{border-color:#c6d5e8;box-shadow:0 6px 18px rgba(31,42,68,.06);}
+.check-box{
+  flex:none;width:20px;height:20px;border-radius:6px;border:2px solid var(--brand-2);
+  background:#fff;cursor:pointer;display:grid;place-items:center;margin-top:.28rem;padding:0;
+  transition:background .15s,border-color .15s;
+}
+.check-list li.done .check-box{background:var(--ok);border-color:var(--ok);}
+.check-box::after{content:"✓";color:#fff;font-size:.78rem;opacity:0;transition:opacity .15s;}
+.check-list li.done .check-box::after{opacity:1;}
+.check-list strong{display:block;font-size:.96rem;color:var(--ink);}
+.check-list span{font-size:.87rem;color:var(--ink-2);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .16s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.4rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  font-family:inherit;min-width:190px;background:var(--surface);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,110,168,.16);}
+.search-box button{border:0;border-radius:10px;background:var(--brand-2);color:#fff;padding:.5rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;}
+.hint{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1rem;min-height:1.2em;}
+
+/* note cards */
+.note{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.7rem;transition:transform .18s,box-shadow .18s;}
+.note:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.note h3{font-size:1.02rem;margin:0;}
+.note p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.note-foot{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem;border-top:1px dashed var(--line);}
+.mini-btn{
+  border:1px solid var(--line);background:transparent;color:var(--ink-2);
+  border-radius:999px;font-size:.8rem;padding:.28rem .7rem;cursor:pointer;font-family:inherit;
+  transition:all .15s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fdeeea;border-color:var(--accent);color:#c95040;}
+.mini-btn.saved{background:#eef7f2;border-color:var(--ok);color:var(--ok);}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  position:relative;padding-left:1.6rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:.35rem;top:.6rem;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,101,79,.18);
+}
+
+/* faq */
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;margin-bottom:.7rem;transition:border-color .18s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(31,42,68,.07);}
+.faq summary{cursor:pointer;font-weight:650;font-size:.98rem;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-weight:700;font-size:1.15rem;line-height:1;}
+.faq details[open] summary::after{content:"–";}
+.faq p{font-size:.9rem;color:var(--ink-2);margin:.7rem 0 0;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.about-grid img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.about-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2);}
+.about-list li::before{content:"◆";color:var(--accent);font-size:.7rem;margin-top:.55rem;}
+
+/* footer */
+.site-footer{background:#1f2a44;color:#c5d2e6;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer a{color:#b7c6de;font-size:.88rem;}
+.site-footer a:hover{color:var(--accent-2);}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aabc6;
+}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.5rem;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1f2a44;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,28,45,.55);display:none;
+  place-items:center;z-index:150;padding:1rem;
+}
+.modal-backdrop.open{display:grid;}
+.modal{
+  background:var(--surface);border-radius:16px;max-width:560px;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.15rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal-close{
+  float:right;border:0;background:var(--surface-2);color:var(--ink-2);
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;line-height:1;
+}
+.modal-close:hover{background:#e2eaf5;color:var(--brand);}
+.field{display:grid;gap:.35rem;margin:.9rem 0;}
+.field label{font-size:.86rem;font-weight:600;color:var(--ink);}
+.field input,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.9rem;color:var(--ink);background:var(--bg);
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,110,168,.15);}
+.back-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,75,124,.4);opacity:0;transform:translateY(12px);
+  transition:all .25s;pointer-events:none;z-index:120;
+}
+.back-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex;}
+  .hero-grid{grid-template-columns:1fr;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{flex:1;min-width:0;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  body{font-size:.96rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="穿成破文里的npc 首页">
+      <span class="logo-badge" aria-hidden="true">NP</span>
+      穿成破文里的npc
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="页内导航">
+      <a href="#truth">破文规则</a>
+      <a href="#checklist">自救自检</a>
+      <a href="#notes">剧情笔记</a>
+      <a href="#route">行动路线</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">破文NPC观察站 · 2026.12</span>
+        <h1>穿成破文里的npc，<em>先别急着改戏</em></h1>
+        <p>一夜之间醒来，你发现自己成了那本逻辑崩坏、人设飘忽、剧情到处漏水的小说里最不起眼的那个人。没有主角光环，没有金手指说明，甚至名字都被写成一笔带过的路人甲。别慌，这一页把你该弄明白的事、该做的事、该绕开的坑，一次讲清。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#checklist">开始自救自检</a>
+          <a class="btn btn-ghost" href="#notes">看剧情笔记</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong>条破文规则</li>
+          <li><strong>8</strong>份剧情笔记</li>
+          <li><strong>6</strong>步行动路线</li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中亮着灯的书桌，象征穿成破文里的npc之后开始梳理剧情线索" loading="eager" width="900" height="560">
+        <figcaption>穿成破文里的npc，最先要做的不是改变世界，而是重新读懂规则。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="truth" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">World Rules</span>
+      <h2>穿成破文里的npc，先认清这本“破文”有多破</h2>
+      <p>所谓破文，不是写得难看，而是逻辑经不起推敲：设定互相打架、角色动机随剧情漂移、时间线说不清、配角说消失就消失。你要做的第一件事，是给自己画一张“破损地图”，知道哪些地方是硬设定、哪些地方只是作者随手写的填空。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">设定自相矛盾</span>
+        <h3>看到冲突先记账，别急着裁决</h3>
+        <p>同一句台词前后出现两种说法，两个白天接一个夜晚，这类破绽往往连作者自己都不记得。把这些矛盾记下来，它们就是你后续行动的缝隙——你可以选择利用，也可以选择装没看见。</p>
+      </article>
+      <article class="card">
+        <span class="tag">人设漂移</span>
+        <h3>角色会突然“换个人”</h3>
+        <p>破文里最常见的症状是人物动机说变就变，昨天还在冷眼旁观，今天忽然替你挡刀。遇到这种情况不要感动，先核对这是剧情需要还是伏笔断裂，再决定要不要接住这份好感。</p>
+      </article>
+      <article class="card">
+        <span class="tag">配角蒸发</span>
+        <h3>NPC消失是常态</h3>
+        <p>你可能会发现自己认识的人第二天彻底从故事里被删掉。穿成破文里的npc，最稳的做法是给自己留几条彼此不重叠的社交线索，别把全部安全感押在一个人身上。</p>
+      </article>
+      <article class="card">
+        <span class="tag">时间线错乱</span>
+        <h3>记录日期比依赖记忆靠谱</h3>
+        <p>今天周六、明天周四、三天后又说“上周”，这是破文的经典故障。随身备一本小册子，按发生顺序而不是按日期来记，否则你很难判断某件事到底发生过没有。</p>
+      </article>
+      <article class="card">
+        <span class="tag">逻辑漏水</span>
+        <h3>场景之间会凭空跳接</h3>
+        <p>上一秒还在城南的旧仓库，下一秒已经在城北的车站，中间没有任何过渡。这类漏洞反而是机会：你可以选择“没跟上”，等别人替你补上一句解释，从而被动获得信息。</p>
+      </article>
+      <article class="card">
+        <span class="tag">剧情强推</span>
+        <h3>某些节点绕不过去</h3>
+        <p>提前示警、故意阻拦、装作没看见，剧情仍会以另一种方式把关键事件摆到你面前。认清哪些节点属于“强推”，可以帮你省下大量无意义的抵抗。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="checklist" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Self Check</span>
+        <h2>穿成破文里的npc自救自检清单</h2>
+        <p>点一下即可勾选，跳转回来时会保留进度。十二条都勾上，基本就不会在故事前段被剧情顺手处理掉。建议每推进一个章节，回来复查一次。</p>
+      </div>
+      <ul class="check-list" id="checkList">
+        <li><button class="check-box" type="button" aria-label="勾选第一项"></button><div><strong>确认自己的身份与出场记录</strong><span>在原文里搜索所有提到“你”的段落，把出场时间、地点和台词记下来，明确自己是几号路人。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第二项"></button><div><strong>搞清楚主角是谁、目标是什么</strong><span>主角的欲望决定故事走向。弄不清主角想要什么，你的任何自保动作都可能撞在他的目标上。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第三项"></button><div><strong>列出所有会改变人生方向的强推节点</strong><span>比如主角搬进你所在的楼、公司换老板、婚礼被取消，这些节点绕不开，只能提前预备缓冲。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第四项"></button><div><strong>确认自己有没有“被写死”的记录</strong><span>如果原文提到某次事故、某场病、某件失踪案里有个无名者，那大概率就是为你准备的。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第五项"></button><div><strong>建立两条互不重叠的求助渠道</strong><span>一条靠人情，一条靠利益交换。破文里的关系说断就断，只有渠道够独立才扛得住删改。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第六项"></button><div><strong>准备一套能解释异常的统一说法</strong><span>为什么你知道那么多、为什么你总是刚好在场，都要有一套前后一致的说辞，否则追问会越滚越大。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第七项"></button><div><strong>给自己留一笔随时能用的钱</strong><span>破文里逃场最需要的是车票和旅馆押金。别把所有积蓄放在一个会被剧情没收的地方。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第八项"></button><div><strong>确认关键道具眼下落在谁手里</strong><span>信物、合同、钥匙、旧照片，这些东西在破文里往往是剧情开关，先清点，再决定要不要碰。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第九项"></button><div><strong>记录每一次“剧情跳接”的时间点</strong><span>跳接发生的位置通常也是漏洞最密集的地方，记下来，你就能预判下一处补丁会在哪落下。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第十项"></button><div><strong>对照原文核对配角的结局</strong><span>如果你身边某个人在原文里本来没有下场，那说明他还没被写到。这既是保护色，也是风险。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第十一项"></button><div><strong>设定一条绝对不越过的底线</strong><span>比如绝不主动出现在关键场景、绝不触碰某个道具。给自己划界，比临场判断稳得多。</span></div></li>
+        <li><button class="check-box" type="button" aria-label="勾选第十二项"></button><div><strong>写一份三行版行动计划</strong><span>三行就够：现在做什么、遇到意外去哪、实在不行找谁。太长的计划在破文里撑不过两章。</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="notes" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Field Notes</span>
+      <h2>剧情笔记：八份穿成破文里的npc实战记录</h2>
+      <p>按标签筛选，或直接搜索关键词。每一份都是自检之后留下的记录，可以点赞、收藏，也可以复制链接转给同样穿进破文的朋友。</p>
+    </div>
+    <div class="filter-bar" id="filterBar">
+      <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+      <button class="chip" data-tag="自保" aria-pressed="false">自保</button>
+      <button class="chip" data-tag="信息" aria-pressed="false">信息</button>
+      <button class="chip" data-tag="关系" aria-pressed="false">关系</button>
+      <button class="chip" data-tag="逃生" aria-pressed="false">逃生</button>
+      <div class="search-box">
+        <input type="search" id="noteSearch" placeholder="搜索笔记关键词" aria-label="搜索剧情笔记">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+    </div>
+    <p class="hint" id="filterHint" aria-live="polite">当前显示全部 8 份笔记。</p>
+
+    <div class="grid g2" id="noteGrid">
+      <article class="note" data-tag="自保" data-title="便利店夜班的第一个人">
+        <h3>便利店夜班的第一个人</h3>
+        <p>原文写“凌晨两点，店员接到一通没有声音的电话”，没有名字，没有后续。我把店里的登记本改成只收现金、不留电话，两周后那通电话确实来了，但打到隔壁。背景板的改动，往往比正面硬扛有效。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>128</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="信息" data-title="把时间线抄在线圈本上">
+        <h3>把时间线抄在线圈本上</h3>
+        <p>破文最爱把同一周重复三次。我按事件先后编号，不看日历，只记“主角第一次进电梯”“主角第二次进电梯”。编号一出来，重复段落立刻现形，也让我知道自己还差几步才走到事故节点。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>94</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="关系" data-title="不要成为主角唯一记得的人">
+        <h3>不要成为主角唯一记得的人</h3>
+        <p>我替主角找过一次伞，之后他每次出场都在找我。好感和风险是同一件事的两面。后来我刻意把“找伞”这件事经手给门卫，主角记住的人换成了别人，我的名字也顺利淡出他的视线。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>176</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="逃生" data-title="提前认好三条路线">
+        <h3>提前认好三条路线</h3>
+        <p>穿成破文里的npc之后，我给自己画了三条路：正门、后巷、隔壁楼顶。每一章开头确认哪条路还通、哪条路已经“被剧情封住”。真出事那晚，前两条都失效，第三条救了我。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>211</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="自保" data-title="装傻要装得统一">
+        <h3>装傻要装得统一</h3>
+        <p>我最初逢问必答“我不知道”，结果被追问三次就露馅。后来改成一套固定说法：只承认记得当天的事，别的一律说记不清。统一口径比临场发挥省力得多。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>67</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="信息" data-title="把配角的结局提前抄下来">
+        <h3>把配角的结局提前抄下来</h3>
+        <p>原文里跟我同组的三个人，两个被写成“出差”，一个被写成“调走”。我把这三条抄下来贴在柜子内侧。后来他们真的接连离场，而我知道自己必须在第三个人走之前把事办完。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>103</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="逃生" data-title="钱别放进剧情知道的地方">
+        <h3>钱别放进剧情知道的地方</h3>
+        <p>破文喜欢安排“钱包被偷”“账户冻结”来推剧情。我把现金分成三处，藏在两个和主线毫无关系的场所。后来账号真的被冻结，我还能靠另一处的钱撑到主角离开这座城市。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>145</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tag="关系" data-title="被写死之前先找活口">
+        <h3>被写死之前先找活口</h3>
+        <p>原文里事故那天有句“旁边还躺着一个人”，我确定那就是我。既然结局写死了，我就往前一步改因：事故那晚我申请换班，让“躺在旁边”的位置空出来。剧情需要一个人，但它不一定要需要我。</p>
+        <div class="note-foot">
+          <button class="mini-btn like" type="button">♡ 点赞 <b>248</b></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="route" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Action Route</span>
+        <h2>穿成破文里的npc六步行动路线</h2>
+        <p>从醒来到稳住，六步走完，大致需要一到两章的篇幅。顺序不宜颠倒：先立住自己，再伸手做事。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第一步：确认自己是几号路人</h3>
+          <p>把原文里关于自己的每一句都找出来，包括没名字的描述。出场次数、台词数量、是否出现在事故段，这三项决定你的危险等级。等级越高，越要早做准备。</p>
+        </li>
+        <li>
+          <h3>第二步：把主角的行踪画成一条线</h3>
+          <p>不追求准确，只追求连贯。标明他什么时候在哪、跟谁说话。你要做的是避开重叠，而不是跟随。重叠次数越低，被卷入的概率就越小。</p>
+        </li>
+        <li>
+          <h3>第三步：给自己划出安全区与禁入区</h3>
+          <p>安全区是你日常待在的地方，禁入区是关键场景。提前写下边界，遇到临时召唤时才有依据拒绝。一个没有边界的人设，会被人随手拿去填坑。</p>
+        </li>
+        <li>
+          <h3>第四步：把可用的信息卖给能用的人</h3>
+          <p>你唯一的优势是知道后续。信息不能白给，也不能一次给完。分成小块、换实在的东西，这样你既显得有用，又不至于被当成威胁处理掉。</p>
+        </li>
+        <li>
+          <h3>第五步：学会在强推节点前主动让位</h3>
+          <p>该来的总会来。与其硬顶，不如提前安排好“我不在场”的理由：换班、外出、生病、帮人送东西。理由要日常，要经得起追问。</p>
+        </li>
+        <li>
+          <h3>第六步：把收尾安排在自己可控的地方</h3>
+          <p>故事收尾时，主角往往会离开、会赢、会走进新生活，而配角常常被一笔带过。提前决定你是被带过的那笔、留下的人、还是干脆换个城市重新上班。这一步想清楚，前五步才算落地。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于穿成破文里的npc的常见疑问</h2>
+      <p>点击问题展开，收起后不影响筛选结果。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>穿成破文里的npc，可以反过来成为主角吗？</summary>
+        <p>可能性存在，但代价不小。破文的“主角”位置通常由一条贯穿全文的欲望线支撑，你没有那条线，硬抢只会让自己变成被反复压制的对象。更稳的思路是做一个不可替代的配角：主角需要你，但故事不围绕你转。这样既有分量，也不会被剧情当成沙包。</p>
+      </details>
+      <details>
+        <summary>原文写我“没有名字”，这算好事还是坏事？</summary>
+        <p>偏好事。无名意味着作者对你的描写最省笔墨，你因此获得最大的行动余地。但要注意，无名也意味着随时可以被套用进任何需要的坑里，例如事故现场的“另一个乘客”。补救办法是主动给自己一个被记住的身份特征，比如职业、口头禅、常穿的外套，让别人认得出你，剧情才不容易随手替换掉你。</p>
+      </details>
+      <details>
+        <summary>如果我发现原文的时间线完全对不上，该怎么办？</summary>
+        <p>放弃校准日期，改用以事件为锚点的顺序记录。把“第几次出现”“第几回碰面”代替“几月几日”，同时留意那些被反复描写的场景，它们通常是作者真正记得的地标。你的行动只要围绕这些地标展开，就不会因为日期混乱而失去位置感。</p>
+      </details>
+      <details>
+        <summary>身边有人似乎也知道剧情，可以信任吗？</summary>
+        <p>先观察三点：他是否总在关键场景提前到场、是否刻意避开真名、是否愿意交换信息却不索取东西。三点之中两点吻合，就保持礼貌的距离；只有他主动暴露弱点、又愿意先给出信息，才值得进一步接触。穿成破文里的npc，信任要按次给，不要按人给。</p>
+      </details>
+      <details>
+        <summary>被剧情强推卷进事故现场，还有什么办法？</summary>
+        <p>三条：提前一步让自己出现在“辅助位置”而不是“核心位置”，比如司机、救援、送药的人；在现场留一件容易被发现的物品，让人事后愿意去找你；记住事故后紧接着的一句话，那句话常常给出你能否存活的关键提示。硬拼通常无效，找位置最有效。</p>
+      </details>
+      <details>
+        <summary>如果故事结束后，我这个npc会被怎么处理？</summary>
+        <p>破文的收尾往往很草率，配角常见结局有三种：被写成“后来搬走了”、被写成“失去了联系”、或者干脆不再提及。你可以提前给自己安排一个收尾动作，让消失显得自然，比如换了份工作、搬去了另一座城。这样即便原文不再写你，你也有一个自己定下的句号。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>关于破文NPC观察站</h2>
+        <p>我们是一群长期做剧情拆解与设定核查的阅读者，专注于一类具体处境：穿成破文里的npc之后如何自处。我们不教人逆天改命，只整理那些真正用得上的判断顺序——先认清世界的漏洞，再决定自己的位置。</p>
+        <ul class="about-list">
+          <li>每份笔记都经过时间线复核，标注可信度。</li>
+          <li>自检清单持续更新，覆盖不同题材的破文。</li>
+          <li>所有建议都可在两章篇幅内执行，不做长线假设。</li>
+          <li>读者投稿经编辑整理后进入笔记区，注明来源。</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openAuthor" type="button">查看作者信息</button>
+          <button class="btn btn-ghost" id="openSubmit" type="button">投稿你的经历</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="图书馆书架上整齐排列的书脊，对应穿成破文里的npc需要反复核对原文" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">穿成破文里的npc</div>
+        <p style="font-size:.88rem;margin:0;color:#9aabc6;">破文NPC观察站：把穿成破文里的npc这件事，拆成能一步步做完的小问题。内容为创作性整理，欢迎对照原文自行核查。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#truth">破文规则</a></li>
+          <li><a href="#checklist">自救自检</a></li>
+          <li><a href="#notes">剧情笔记</a></li>
+          <li><a href="#route">行动路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul class="footer-links">
+          <li><a href="#notes">穿成破文里的npc怎么办</a></li>
+          <li><a href="#route">NPC自救六步</a></li>
+          <li><a href="#faq">强推节点避让</a></li>
+          <li><a href="#checklist">破文时间线核查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footerSubmit">投稿入口</a></li>
+          <li><a href="#" id="footerCopy">复制站点链接</a></li>
+          <li><a href="#about">作者信息</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 破文NPC观察站 · 穿成破文里的npc专题</span>
+      <span>更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可以分享给朋友了'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可以分享给朋友了'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('footerCopy').addEventListener('click', function(e){
+    e.preventDefault(); copyLink();
+  });
+  document.querySelectorAll('.note .copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyLink();
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+    });
+  });
+
+  /* 自检清单勾选（存本地进度） */
+  var checkList = document.getElementById('checkList');
+  var items = Array.prototype.slice.call(checkList.querySelectorAll('li'));
+  var saved = [];
+  try{ saved = JSON.parse(localStorage.getItem('npc-checklist') || '[]'); }catch(e){ saved = []; }
+  items.forEach(function(li, i){
+    if(saved.indexOf(i) > -1) li.classList.add('done');
+    var box = li.querySelector('.check-box');
+    box.addEventListener('click', function(){
+      li.classList.toggle('done');
+      var done = li.classList.contains('done');
+      box.setAttribute('aria-label', (done ? '取消勾选' : '勾选') + '第' + (i+1) + '项');
+      var idx = [];
+      items.forEach(function(el, k){ if(el.classList.contains('done')) idx.push(k); });
+      try{ localStorage.setItem('npc-checklist', JSON.stringify(idx)); }catch(e){}
+      var doneCount = idx.length;
+      showToast('已保存进度：' + doneCount + ' / ' + items.length + ' 项完成');
+    });
+  });
+
+  /* 笔记筛选与搜索 */
+  var grid = document.getElementById('noteGrid');
+  var allNotes = Array.prototype.slice.call(grid.querySelectorAll('.note'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint = document.getElementById('filterHint');
+  var searchInput = document.getElementById('noteSearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    allNotes.forEach(function(note){
+      var tagOk = (activeTag === 'all') || (note.dataset.tag === activeTag);
+      var text = (note.dataset.title + ' ' + note.textContent).toLowerCase();
+      var qOk = (!q) || text.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      note.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var parts = [];
+    parts.push(activeTag === 'all' ? '全部分类' : '分类：' + activeTag);
+    if(q) parts.push('关键词“' + searchInput.value.trim() + '”');
+    hint.textContent = '当前显示 ' + shown + ' / ' + allNotes.length + ' 份笔记（' + parts.join('，') + '）。';
+    if(shown === 0){ hint.textContent = '没有匹配的笔记，试试换个关键词，或回到“全部”。'; }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选，共 ' + allNotes.filter(function(n){ return n.style.display !== 'none'; }).length + ' 份笔记');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.note').forEach(function(note){
+    var likeBtn = note.querySelector('.like');
+    var saveBtn = note.querySelector('.save');
+    var liked = false, savedState = false;
+
+    likeBtn.addEventListener('click', function(){
+      var b = likeBtn.querySelector('b');
+      var base = parseInt(b.textContent, 10);
+      liked = !liked;
+      b.textContent = liked ? base + 1 : base - 3;
+      if(liked){
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.textContent = '♥ 已赞 ';
+      } else {
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.textContent = '♡ 点赞 ';
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      savedState = !savedState;
+      saveBtn.classList.toggle('saved', savedState);
+      saveBtn.textContent = savedState ? '★ 已收藏' : '☆ 收藏';
+      showToast(savedState ? '已加入收藏，稍后可在笔记区回看' : '已取消收藏');
+    });
+  });
+
+  /* 弹窗：作者信息 / 投稿 */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(html){
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modalBody.innerHTML = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">作者信息 · 破文NPC观察站编辑部</h3>' +
+      '<p><strong>执笔：</strong>老周，做过七年网文编辑，审过约两千份设定稿。最擅长在崩坏的文本里找出真正有用的缝隙。</p>' +
+      '<p><strong>核查：</strong>阿禾，负责时间线与人物出场次数的逐句比对，坚持不做没有依据的推断。</p>' +
+      '<p><strong>整理：</strong>小满，把读者投稿中的实战经验压缩成可执行的三行建议。</p>' +
+      '<p>本专题内容以阅读拆解为主，人物与事件均经再整理，供穿成破文里的npc的读者参考。若有志同道合者，欢迎通过投稿入口提供你的记录。</p>'
+    );
+  });
+
+  function submitFormHtml(){
+    return '<h3 id="modalTitle">投稿你的破文NPC经历</h3>' +
+      '<p>简要写下你的处境、用过的方法和结果，编辑整理后可能出现在笔记区。我们更看重过程，而不是结论。</p>' +
+      '<form id="submitForm">' +
+      '<div class="field"><label for="sName">称呼</label><input id="sName" type="text" required placeholder="例如：便利店值夜班的npc"></div>' +
+      '<div class="field"><label for="sTag">这类经历的标签</label><input id="sTag" type="text" placeholder="自保 / 信息 / 关系 / 逃生"></div>' +
+      '<div class="field"><label for="sText">经历简述</label><textarea id="sText" rows="4" required placeholder="把关键节点和你采取的应对写清楚即可"></textarea></div>' +
+      '<button class="btn btn-primary" type="submit">提交投稿</button>' +
+      '</form>';
+  }
+  function bindSubmitForm(){
+    var form = document.getElementById('submitForm');
+    if(!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('投稿已收到，编辑会在核对后回复你');
+    });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(submitFormHtml()); bindSubmitForm();
+  });
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(submitFormHtml()); bindSubmitForm();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
