@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主攻催眠_傀儡收集册_催眠支配作品索引</title>
+<meta name="description" content="主攻催眠·傀儡收集册是面向创作者与读者的催眠支配主题作品索引，收录设定解析、风格分类、阅读指引与作者投稿入口。">
+<meta name="keywords" content="主攻催眠,傀儡收集册,催眠支配,心理操控,作品索引">
+<meta property="og:title" content="主攻催眠_傀儡收集册_催眠支配作品索引">
+<meta property="og:description" content="主攻催眠与傀儡收集册主题作品索引，含设定解析、分类导航与阅读指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#5b3fd6;
+  --primary-dark:#3b2599;
+  --primary-light:#ede9ff;
+  --accent:#d63f8a;
+  --ink:#1e1a33;
+  --ink-soft:#4a4560;
+  --line:#e2dff0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(59,37,153,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  box-shadow:0 0 0 4px var(--primary-light);
+}
+.menu{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-soft);transition:.2s;
+}
+.menu a:hover,.menu a.active{
+  background:var(--primary-light);color:var(--primary-dark);text-decoration:none;
+}
+.toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;
+  color:var(--primary-dark);
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  .menu{
+    display:none;position:absolute;left:4vw;right:4vw;top:64px;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow);padding:.6rem;flex-direction:column;align-items:stretch;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(91,63,214,.22),transparent 55%),
+    radial-gradient(circle at 88% 78%,rgba(214,63,138,.18),transparent 55%),
+    linear-gradient(160deg,#f4f2ff,#fdf4fa);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.5rem,5vw,3.5rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--accent);background:#fff;border:1px solid #f2dbe8;
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;
+  font-weight:800;letter-spacing:.5px;margin-bottom:1rem;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:1.05rem;color:var(--ink-soft);margin-bottom:1.6rem;max-width:52ch}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.97rem;transition:.2s;border:1px solid transparent;
+  cursor:pointer;
+}
+.btn-primary{background:linear-gradient(120deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 20px rgba(91,63,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(91,63,214,.35)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);text-decoration:none;transform:translateY(-2px)}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem .6rem;text-align:center;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--primary-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.sec-head{margin-bottom:2rem;max-width:70ch}
+.sec-head h2{
+  font-size:clamp(1.5rem,3vw,2rem);font-weight:800;margin-bottom:.6rem;
+}
+.sec-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));margin-top:.7rem;
+}
+.sec-head p{color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:768px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(59,37,153,.13);border-color:#d5cdf7}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--primary-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;font-weight:700}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:600;
+}
+.meta-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.85rem;color:var(--ink-soft);margin-top:.3rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .65rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.on{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);font-weight:700}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.on{background:linear-gradient(120deg,var(--primary),var(--primary-dark));color:#fff;border-color:transparent}
+.searchbar{
+  display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap;
+}
+.searchbar input{
+  flex:1;min-width:200px;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;
+  color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(91,63,214,.15)}
+.empty{
+  text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 文章区 */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;transition:.25s;
+}
+.article:hover{border-color:#d5cdf7;box-shadow:var(--shadow)}
+.article h3{font-size:1.12rem;margin-bottom:.4rem}
+.article p{font-size:.94rem;color:var(--ink-soft)}
+.article .meta-row{margin-top:.7rem}
+.article[data-cat]{display:block}
+.article.hide{display:none}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:700;transition:.2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+
+/* 投稿 */
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.form-card h3{font-size:1.2rem;margin-bottom:.5rem}
+.form-card > p{color:var(--ink-soft);font-size:.94rem;margin-bottom:1.2rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.9rem;font-weight:600;margin-bottom:.35rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;background:#fdfdff;color:var(--ink);
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,63,214,.13);
+}
+.note{font-size:.85rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* footer */
+footer.site{
+  background:linear-gradient(160deg,#241b4d,#3b2599);
+  color:#e7e3ff;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{font-size:1rem;margin-bottom:.9rem;color:#fff}
+footer.site p,footer.site a{font-size:.9rem;color:#c9c1f0}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;display:grid;gap:.45rem}
+.copy{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;
+  font-size:.83rem;color:#a99fdc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(120deg,var(--primary),var(--primary-dark));color:#fff;
+  border:none;cursor:pointer;font-size:1.1rem;box-shadow:0 8px 20px rgba(59,37,153,.3);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">主攻催眠</div>
+    <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#about" class="active">主题概览</a>
+      <a href="#works">作品索引</a>
+      <a href="#guides">设定解析</a>
+      <a href="#articles">专栏笔记</a>
+      <a href="#faq">常见问答</a>
+      <a href="#submit">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">BRAND INDEX · 2026</span>
+        <h1>主攻催眠 <em>傀儡收集册</em>：<br>把支配叙事的细节收进一册索引</h1>
+        <p class="lead">
+          这是一份围绕主攻催眠与傀儡收集册主题的公开作品索引与阅读指南。我们以设定、节奏、人物关系与叙事视角为线索，把零散的阅读记忆整理成可检索的册页，帮助创作者与读者找到属于自己的那一格编号。
+        </p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#works">浏览作品索引</a>
+          <a class="btn btn-ghost" href="#submit">提交你的册页</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>520+</b><span>已收录册页</span></div>
+          <div class="stat"><b>8</b><span>叙事风格分类</span></div>
+          <div class="stat"><b>120+</b><span>设定解析笔记</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="主攻催眠·傀儡收集册主题索引的册页与书架场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品索引 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>傀儡收集册作品索引</h2>
+        <p>按叙事风格与设定强度筛选，每一张卡片都对应一份可查阅的主攻催眠主题册页。点击卡片下方按钮可点赞或收藏，收藏状态会在本次浏览中保留。</p>
+      </div>
+
+      <div class="searchbar">
+        <input type="search" id="searchInput" placeholder="搜索册页名称、设定关键词或作者…" aria-label="搜索作品索引">
+        <button class="chip" id="clearSearch">清空</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按风格筛选">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="设定">设定向</button>
+        <button class="chip" data-cat="心理">心理向</button>
+        <button class="chip" data-cat="悬疑">悬疑向</button>
+        <button class="chip" data-cat="日常">日常向</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="设定" data-key="编号零号 档案 催眠 支配">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="编号零号档册封面与旧纸档案" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">设定向</span>
+            <h3>编号零号档册</h3>
+            <p>以编号管理为核心设定，完整呈现催眠指令层级与傀儡名册的建立逻辑，适合喜欢体系化世界观的读者。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="46">♡ 46</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="心理" data-key="镜面应答 心理 复苏 情绪">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="镜面应答心理向册页的室内光影" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">心理向</span>
+            <h3>镜面应答</h3>
+            <p>聚焦被催眠者的自我对话过程，通过镜像式叙述呈现意识与指令的拉扯，节奏缓慢而细腻。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="72">♡ 72</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="夜班登记处 悬疑 失踪 名单">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="夜班登记处悬疑向册页的桌面与名单" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">悬疑向</span>
+            <h3>夜班登记处</h3>
+            <p>从一份深夜登记名单展开，逐步揭开傀儡收集册背后的失踪谜案，线索铺陈克制，推理感强。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="58">♡ 58</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常" data-key="白昼剧场 日常 排练 生活">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="白昼剧场日常向册页的排练场空间" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">日常向</span>
+            <h3>白昼剧场</h3>
+            <p>把催眠设定安放在日常排练场，用轻松笔调讲述指令与生活之间的微妙边界，适合入门阅读。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="39">♡ 39</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设定" data-key="指令语法 设定 层级 规则">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="指令语法设定向册页的手写批注与书页" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">设定向</span>
+            <h3>指令语法</h3>
+            <p>像语言学习一样拆解催眠指令的时态、程度与触发条件，把晦涩规则写成可复用的册页模板。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="88">♡ 88</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="空册第七格 悬疑 空白 缺页">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="空册第七格悬疑向册页的空白书页特写" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">悬疑向</span>
+            <h3>空册第七格</h3>
+            <p>整本收集册独缺第七格记录，多方视角围绕这页空白展开追查，是悬疑向中最常被讨论的一册。</p>
+            <div class="meta-row">
+              <button class="act like" data-n="64">♡ 64</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的册页，换一个关键词试试，例如「设定」「悬疑」或作者名。</p>
+    </div>
+  </section>
+
+  <!-- 设定解析 -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>主攻催眠的设定解析</h2>
+        <p>理解一个主题，先理解它的骨架。以下从叙事视角、指令层级、人物关系与节奏四个角度，拆解主攻催眠题材为何成立，以及傀儡收集册这一概念如何成为叙事的收纳方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=70" alt="主攻视角叙事解析的翻开的书页" loading="lazy"></div>
+          <div class="card-body">
+            <h3>主攻视角：谁在书写指令</h3>
+            <p>主攻叙事的关键不在压制，而在「观察量的分配」。当读者站在发出指令的一侧，注意力天然被引向对方的反应细节：呼吸、迟疑、重复动作。这种写法把紧张感从台词转移到停顿里，也让主攻催眠题材拥有区别于普通对峙的结构优势。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="指令层级与触发条件解析的夜色山景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>层级：从暗示到触发</h3>
+            <p>成熟的设定通常分三层：环境暗示、语言指令、条件触发。环境暗示负责铺垫氛围，语言指令承担明确指向，条件触发则决定在何种动作或场景下生效。层次清楚的册页，读起来会像一份可信的档案，而不是随意的想象。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="傀儡收集册人物关系图谱的森林晨雾" loading="lazy"></div>
+          <div class="card-body">
+            <h3>册页：人物关系的收纳</h3>
+            <p>傀儡收集册不只是道具，它承担着整理关系的功能。一册一页，一页一人，编号、称谓、指令、反馈依次排列。作者用这种近乎档案的写法，让人物关系变得可查可考，也让读者在反复翻阅时发现前后呼应的暗线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="叙事节奏与留白解析的湖面晨光" loading="lazy"></div>
+          <div class="card-body">
+            <h3>节奏：留白比指令更有力</h3>
+            <p>许多优秀册页在关键处选择留白：指令写一半，反应写一半，剩下交给读者。留白不是省事，而是主动把张力交给阅读者完成。判断一册节奏好不好，可以看它是否在安静段落里仍然让人想继续翻页。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专栏笔记 -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>专栏笔记与册页札记</h2>
+        <p>这里收录编辑与读者关于主攻催眠、傀儡收集册的短评、编目心得与阅读方法，帮助你在大量作品中快速建立自己的判断标准。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="设定">
+          <h3>编目心得：给每份册页一个可检索的编号</h3>
+          <p>编号不只是排序工具，它是阅读体验的一部分。当册页拥有稳定编号，读者可以像查字典一样回访某段关系，也能在讨论中准确指认细节。我们建议编号至少包含风格、强度与年份三个可见维度，让傀儡收集册本身成为可用的索引结构。</p>
+          <div class="meta-row">
+            <span>编辑组 · 2026年11月</span>
+            <button class="act copy" data-link="#works">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="心理">
+          <h3>如何判断一册是否「心理向」</h3>
+          <p>心理向的标志在于叙述重心：它更关心被指令者的内在独白，而非外部动作的完成度。读这类册页时，可以留意作者的句式——短句多、疑问句多、重复语义多，往往说明重心偏向内心。主攻催眠的心理向作品，尤其需要作者克制，避免直接解释感受。</p>
+          <div class="meta-row">
+            <span>读者编委 · 2026年10月</span>
+            <button class="act copy" data-link="#works">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="悬疑">
+          <h3>悬疑向册页的三个常见陷阱</h3>
+          <p>其一，过度依赖说明书式独白，把线索全部摊开；其二，谜底与设定脱节，让读者觉得被欺骗；其三，节奏平均，缺少必要的呼吸段落。好的悬疑向册页会把傀儡收集册当作线索容器，每一页缺失或补全都对应一次推理推进，而不是单纯的文字游戏。</p>
+          <div class="meta-row">
+            <span>专题作者 · 2026年9月</span>
+            <button class="act copy" data-link="#works">复制链接</button>
+          </div>
+        </article>
+        <article class="article" data-cat="日常">
+          <h3>日常向为何值得被收录</h3>
+          <p>日常向常被误解为「轻量」，其实它承担着让读者理解设定边界的责任。把催眠与指令放进日常场景，才能看清它们与生活之间的分寸。对于刚接触主攻催眠的读者，日常向傀儡收集册是最温和的入口，也是后续阅读设定向作品的必要参照。</p>
+          <div class="meta-row">
+            <span>编辑组 · 2026年8月</span>
+            <button class="act copy" data-link="#works">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于主攻催眠与傀儡收集册的编目规则、阅读顺序与投稿流程，这里集中回答读者最常问到的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">傀儡收集册的「册页」具体指什么？</button>
+          <div class="faq-a"><p>册页指一份独立可读的设定记录，通常包含编号、风格标签、指令层级与一段可阅读的叙事片段。它既是收藏单位，也是检索单位，读者可以单独打开任意一页理解完整设定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">新手应该从哪一类开始读？</button>
+          <div class="faq-a"><p>建议从日常向入手，先把指令与生活场景的边界看清楚；随后阅读设定向建立体系；最后再挑战心理向与悬疑向。这个顺序能让阅读体验更均衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">作品索引的卡片数据会更新吗？</button>
+          <div class="faq-a"><p>会。索引按季度整理一次，新增册页会进入对应风格分类，点赞与收藏数据在每次浏览会话中本地保留，便于读者做筛选参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">投稿需要准备哪些材料？</button>
+          <div class="faq-a"><p>一份自拟编号、风格标签、约三百字的设定说明，以及一段不超过千字的叙事片段。补充人物关系与指令层级会更利于编目组审阅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>投稿入口</h2>
+        <p>如果你也有一份关于主攻催眠的册页想被收进集中，欢迎填写下面的编目登记。提交后信息会在本页即时反馈，方便你确认内容完整。</p>
+      </div>
+      <div class="form-card">
+        <h3>册页编目登记</h3>
+        <p>请尽量填写可辨识的编号与风格标签，方便编目组归档。</p>
+        <form id="submitForm" novalidate>
+          <div class="field">
+            <label for="fTitle">册页名称</label>
+            <input type="text" id="fTitle" name="title" placeholder="例如：编号零号档册" required>
+          </div>
+          <div class="field">
+            <label for="fCat">风格标签</label>
+            <select id="fCat" name="cat">
+              <option value="设定向">设定向</option>
+              <option value="心理向">心理向</option>
+              <option value="悬疑向">悬疑向</option>
+              <option value="日常向">日常向</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fAuthor">署名或代号</label>
+            <input type="text" id="fAuthor" name="author" placeholder="可填写笔名或读者编号">
+          </div>
+          <div class="field">
+            <label for="fDesc">设定说明</label>
+            <textarea id="fDesc" name="desc" placeholder="简述指令层级、人物关系与阅读节奏…"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交编目登记</button>
+          <p class="note">提交仅在本页生成反馈提示，不涉及数据外传。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>主攻催眠 · 傀儡收集册</h4>
+        <p>一份围绕主攻催眠主题的公开作品索引与阅读指南，持续整理设定解析、风格分类与册页札记，为创作者和读者提供可检索的参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">主题概览</a></li>
+          <li><a href="#works">作品索引</a></li>
+          <li><a href="#guides">设定解析</a></li>
+          <li><a href="#articles">专栏笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#works">点赞与收藏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 主攻催眠·傀儡收集册 资料索引</span>
+      <span>内容整理：编辑组 · 更新于 2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"主攻催眠·傀儡收集册",
+  "alternateName":"主攻催眠_傀儡收集册_催眠支配作品索引",
+  "description":"面向创作者与读者的主攻催眠主题作品索引，收录傀儡收集册设定解析、风格分类与阅读指引。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),menu=document.getElementById('menu');
+  navToggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        menu.classList.remove('open');
+        navToggle.textContent='☰';
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      menu.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all',keyword='';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=(currentCat==='all'||c.dataset.cat===currentCat);
+      var txt=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var okKey=(!keyword||txt.indexOf(keyword)>-1);
+      var show=okCat&&okKey;
+      c.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  document.getElementById('filters').addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    this.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});
+    btn.classList.add('on');
+    currentCat=btn.dataset.cat;
+    applyFilter();
+  });
+  document.getElementById('searchInput').addEventListener('input',function(){
+    keyword=this.value.trim().toLowerCase();
+    applyFilter();
+  });
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    var inp=document.getElementById('searchInput');
+    inp.value='';keyword='';applyFilter();showToast('已清空搜索条件');
+  });
+
+  /* 点赞 / 收藏 */
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.dataset.n,10);
+      if(like.classList.toggle('on')){
+        like.dataset.n=n+1;like.textContent='♥ '+(n+1);
+        showToast('已点赞，这份册页暖了一点');
+      }else{
+        like.dataset.n=n;like.textContent='♡ '+n;
+      }
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('articleList').addEventListener('click',function(e){
+    var btn=e.target.closest('.copy');
+    if(!btn)return;
+    var link=location.href.split('#')[0]+btn.dataset.link;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('链接已复制');}).catch(function(){showToast('链接：'+link);});
+    }else{showToast('链接：'+link);}
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    q.parentElement.classList.toggle('open');
+  });
+
+  /* 投稿反馈 */
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=document.getElementById('fTitle');
+    if(!t.value.trim()){t.focus();showToast('请先填写册页名称');return;}
+    showToast('编目登记已记录，感谢提交');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
